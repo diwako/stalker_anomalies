@@ -1,4 +1,4 @@
-class cfgSounds {
+class CfgSounds {
     sounds[] = {};
 
     class gravi_blowout1

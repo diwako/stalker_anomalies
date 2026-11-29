@@ -1,4 +1,4 @@
-class cfgVehicles {
+class CfgVehicles {
     class Item_Base_F;
 
     class GVAR(anomalyDetector): Item_Base_F {

@@ -1,4 +1,4 @@
-class cfgAmmo {
+class CfgAmmo {
     class GrenadeHand_stone;
 
     class GVAR(boltAmmo): GrenadeHand_stone
