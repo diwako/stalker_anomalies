@@ -1,4 +1,4 @@
-class cfgMagazines {
+class CfgMagazines {
     class HandGrenade_Stone;
 
     class bolts_infinite: HandGrenade_Stone {
